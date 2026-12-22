@@ -1,6 +1,6 @@
 {% set python_min = "3.12" %}
 {% set name = "imod" %}
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: b1d81494b461f66b1ba6929ff5fdbfaa1cce272f88a017aeab36425a19312144
+  sha256: 639abab6569d1018f0fccd4f87854ee38d25ce971212536d94b41dfb139e3588
 
 build:
   number: 0
